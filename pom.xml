@@ -55,5 +55,12 @@
 
         </plugins>
     </build>
-
+<!-- Nexus Repository Configuration -->
+<distributionManagement>
+    <repository>
+        <id>nexus-releases</id>
+        <name>Nexus Releases</name>
+        <url>http://3.111.41.169:8081/repository/maven-releases/</url>
+    </repository>
+</distributionManagement>
 </project>
